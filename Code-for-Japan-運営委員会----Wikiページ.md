@@ -6,7 +6,7 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 
 運営委員会 MTG日程
 ---------
-* ~~09/01(火)　20:00〜~~
+* ~~09/01(火)　21:00〜~~
 * 09/16(水)　20:00〜
 * 10/05(月)　20:00〜
 * 10/19(月)　20:00〜
@@ -14,7 +14,9 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 
 議事録
 -------
-* [第1回運営委員会 議事録 (2015/09/01)] (https://docs.google.com/document/d/1EgXCgojMi-u0K9mWR0tCdjirp7Zj95XvMGv0fWcXT2o/edit)
+* [第1回運営委員会 議事録 (2015/09/01 21:00-)] (https://docs.google.com/document/d/1EgXCgojMi-u0K9mWR0tCdjirp7Zj95XvMGv0fWcXT2o/edit)
    - [CfJ運営委員会ワークシート0901](https://docs.google.com/spreadsheets/d/1zWfEz4Ps7yeVnDL8bqB6zeM2H4hRciWOOalcCgOP2l8/edit#gid=0)
    - [Code for Japan コピー＆クレド案 2015](https://docs.google.com/document/d/19eCm7-QOgAs1pwEfKS58m-6MuweQmjPauerFRBcFGBM/edit)
+
+* [第2回運営委員会 議事録 (2015/09/16 20:00-)] (https://docs.google.com/document/d/1EgXCgojMi-u0K9mWR0tCdjirp7Zj95XvMGv0fWcXT2o/edit)
 
