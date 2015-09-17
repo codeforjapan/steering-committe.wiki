@@ -22,6 +22,16 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
    - [CfJ運営委員会ワークシート0901](https://docs.google.com/spreadsheets/d/1zWfEz4Ps7yeVnDL8bqB6zeM2H4hRciWOOalcCgOP2l8/edit#gid=0)
   - [Code for Japan コピー＆クレド案 2015](https://docs.google.com/document/d/19eCm7-QOgAs1pwEfKS58m-6MuweQmjPauerFRBcFGBM/edit)
 
+タスク担当
+---
+1. クレドの修正案（伴野・鈴木）
+2. 運営委員会の会議設計（福島・榎本）
+3. 理事、会員などの役割や選任方法の確定（関）
+4. 営利・非営利について（柴田）
+5. プロジェクトの立ち上げ方と進め方（小俣、高木）
+6. 報酬についての考え方（牧）
+7. アドバイザーについての考え方（牧）
+
 その他
 ---
 * [共通のメモ](https://docs.google.com/document/d/1EgXCgojMi-u0K9mWR0tCdjirp7Zj95XvMGv0fWcXT2o/edit#heading=h.fb8b0z5mi1xs)
