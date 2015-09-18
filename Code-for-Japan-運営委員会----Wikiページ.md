@@ -4,10 +4,6 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 第1回の運営委員会が開催されましたので議事録を公開します。  
 次回は9/16に開催予定です。
 
-タスク一覧
-----------
-[![Stories in Ready](https://badge.waffle.io/codeforjapan/governance.png?label=ready&title=Ready) 運営委員会タスクボード](https://waffle.io/codeforjapan/steering-committe)
-
 運営委員会 MTG日程
 ---------
 * ~~09/01(火)　21:00〜~~
@@ -26,8 +22,11 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
    - [CfJ運営委員会ワークシート0901](https://docs.google.com/spreadsheets/d/1zWfEz4Ps7yeVnDL8bqB6zeM2H4hRciWOOalcCgOP2l8/edit#gid=0)
   - [Code for Japan コピー＆クレド案 2015](https://docs.google.com/document/d/19eCm7-QOgAs1pwEfKS58m-6MuweQmjPauerFRBcFGBM/edit)
 
-タスク担当
----
+タスク一覧
+----------
+[![Stories in Ready](https://badge.waffle.io/codeforjapan/governance.png?label=ready&title=Ready) 運営委員会タスクボード](https://waffle.io/codeforjapan/steering-committe)
+
+### タスク担当
 1. クレドの修正案（伴野・鈴木）
 2. 運営委員会の会議設計（福島・榎本）
 3. 理事、会員などの役割や選任方法の確定（関）
