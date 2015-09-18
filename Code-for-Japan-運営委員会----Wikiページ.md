@@ -4,6 +4,10 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 第1回の運営委員会が開催されましたので議事録を公開します。  
 次回は9/16に開催予定です。
 
+タスク一覧
+----------
+[![Stories in Ready](https://badge.waffle.io/codeforjapan/governance.png?label=ready&title=Ready) 運営委員会タスクボード](https://waffle.io/codeforjapan/steering-committe)
+
 運営委員会 MTG日程
 ---------
 * ~~09/01(火)　21:00〜~~
