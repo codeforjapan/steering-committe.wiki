@@ -29,6 +29,7 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 ### タスク担当
 1. クレドの修正案（伴野・鈴木）
 2. 運営委員会の会議設計（福島・榎本）
+ - [運営委員会検討案](https://docs.google.com/document/d/1-GHrXonkCpFgE2q5hlxlhDRkvYuI4IoacMnK6lDRxig/edit)
 3. 理事、会員などの役割や選任方法の確定（関）
 4. 営利・非営利について（柴田）
 5. プロジェクトの立ち上げ方と進め方（小俣、高木）
