@@ -36,7 +36,7 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
  - [運営委員会検討案](https://docs.google.com/document/d/1-GHrXonkCpFgE2q5hlxlhDRkvYuI4IoacMnK6lDRxig/edit)
 3. 理事、会員などの役割や選任方法の確定（関）
 4. 営利・非営利について（柴田）
-  -[非営利組織としてのCode for Japan](https://docs.google.com/presentation/d/1DZviS86rObJNXeKQcN5G44eGiYnhSRRGUB9h6n1dVDE/edit#slide=id.p)
+ - [非営利組織としてのCode for Japan](https://docs.google.com/presentation/d/1DZviS86rObJNXeKQcN5G44eGiYnhSRRGUB9h6n1dVDE/edit#slide=id.p)
 5. プロジェクトの立ち上げ方と進め方（小俣、高木）
 6. 報酬についての考え方（牧）
 7. アドバイザーについての考え方（牧）
