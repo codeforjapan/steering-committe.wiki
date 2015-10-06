@@ -22,7 +22,7 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
    - [CfJ運営委員会ワークシート0901](https://docs.google.com/spreadsheets/d/1zWfEz4Ps7yeVnDL8bqB6zeM2H4hRciWOOalcCgOP2l8/edit#gid=0)
   - [Code for Japan コピー＆クレド案 2015](https://docs.google.com/document/d/19eCm7-QOgAs1pwEfKS58m-6MuweQmjPauerFRBcFGBM/edit)
 
-* [第3回運営委員会 議事録 (2015/10/01 20:00-)] ()
+* [第3回運営委員会 議事録 (2015/10/01 20:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#)
  - [運営委員会検討案](https://docs.google.com/document/d/1-GHrXonkCpFgE2q5hlxlhDRkvYuI4IoacMnK6lDRxig/edit)
 
 
