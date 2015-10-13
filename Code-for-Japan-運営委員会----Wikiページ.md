@@ -38,7 +38,8 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 4. 営利・非営利について（柴田）
  - [非営利組織としてのCode for Japan](https://docs.google.com/presentation/d/1DZviS86rObJNXeKQcN5G44eGiYnhSRRGUB9h6n1dVDE/edit#slide=id.p)
 5. プロジェクトの立ち上げ方と進め方（小俣、高木）
- - [プロジェクトの立ち上げ方と進め方 (小俣案)](https://docs.google.com/document/d/1GQVQCdVHx_HQD88xre6f19rllkO_RipdEXBS9W0oLYk/edit#heading=h.mhfst7hlsiwc)
+ - [プロジェクトの立ち上げ方と進め方 (小俣案)](https://docs.google.com/document/d/1GQVQCdVHx_HQD88xre6f19rllkO_RipdEXBS9W0oLYk/edit)
+ - [プロジェクトの立ち上げ方と進め方 (高木案)](https://docs.google.com/document/d/1jJhgRHF7UJPf-FgAKu21DNFeox-Pl_yyUa02D2_BrgA/edit)
 6. 報酬についての考え方（牧）
 7. アドバイザーについての考え方（牧）
 
