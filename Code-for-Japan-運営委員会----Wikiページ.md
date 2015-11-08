@@ -26,6 +26,8 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 * [第3回運営委員会 議事録 (2015/10/01 20:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.t3uh77xtrt68)
  - [運営委員会検討案](https://docs.google.com/document/d/1-GHrXonkCpFgE2q5hlxlhDRkvYuI4IoacMnK6lDRxig/edit)
 
+* [第4回運営委員会 議事録 (2015/10/01 20:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.r2ri88viipdx)
+ - [運営委員会検討案](https://docs.google.com/document/d/1-GHrXonkCpFgE2q5hlxlhDRkvYuI4IoacMnK6lDRxig/edit)
 
 タスク一覧
 ----------
