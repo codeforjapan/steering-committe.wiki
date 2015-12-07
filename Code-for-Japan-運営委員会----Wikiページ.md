@@ -10,11 +10,10 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 * ~~09/16(水)　20:00〜 第2回~~
 * ~~10/05(月)　20:00〜 第3回~~
 * ~~10/19(月)　20:00〜 第4回~~
-* ~~10/28(水)　20:00〜~~ (都合がつかず順延)
-* ~~11/08(日)　09:00〜 第5回~~ (CfJサミット会場 応接室(ソファールーム)にてF2FのショートMTG)
-* ~~11/25(水)　20:00〜~~ (都合がつかず順延)
-* 12/01(火)　20:00〜 第6回
-* 12/07(月)　20:00〜 第7回
+* ~~10/28(水)　20:00〜 第5回~~ 非開催：都合がつかず順延
+* ~~11/08(日)　09:00〜 第6回~~ (CfJサミット会場 応接室(ソファールーム)にてF2FのショートMTG)
+* ~~11/25(水)　20:00〜~~ 非開催: 都合がつかず順延
+* ~~12/01(火)　20:00〜~~ 第7回
 
 議事録
 -------
@@ -31,9 +30,11 @@ Code for Japan運営委員会は、Code for Japanの運営について議論を�
 
 * [第4回運営委員会 議事録 (2015/10/19 20:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.r2ri88viipdx)
 
-* [第5回運営委員会 議事録 (2015/11/08 9:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.1fx4festeqmh)
+* [第5回運営委員会 議事録 (2015/10/28 20:00-) (非開催)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.1fx4festeqmh)
 
+* [第6回運営委員会 議事録 (2015/11/08 9:00-)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.j44k6pjnngz)
 
+* [第7回運営委員会 議事録 (2015/12/01 20:00-21:00)] (https://docs.google.com/document/d/1wnl_zjvsDYHQcAlkgCCs-dFAfXvr11EVenJwFPEaIA0/edit#heading=h.s65z0x8dzlda)
 
 
 タスク一覧
